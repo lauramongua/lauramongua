@@ -9,7 +9,6 @@
 ### 🚀 Sobre mí
 
 - 🎓 Actualmente cursando **2º de DAW** (Desarrollo de Aplicaciones Web).
-- 💻 Sólida base en **Java** y desarrollando proyectos con **Spring Boot, Python, JavaScript, Node.js y PHP**.
 - 🤖 Apasionada por la **visión artificial, bots de automatización e inteligencia artificial** aplicada al estudio.
 - 🎯 Buscando seguir creciendo como desarrolladora Full Stack / Backend y aportar valor en proyectos reales.
 

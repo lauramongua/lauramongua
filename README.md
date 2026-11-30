@@ -1,7 +1,7 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&section=header&text=%C2%A1Hola!%20Soy%20Laura%20Mongua%20%F0%9F%91%8B&fontSize=38&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Estudiante%20de%202%C2%BA%20de%20Desarrollo%20de%20Aplicaciones%20Web%20(DAW)&descAlignY=58&descSize=16" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&section=header&text=%C2%A1Hola!%20Soy%20Laura%20Mongua&fontSize=38&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Estudiante%20de%202%C2%BA%20de%20Desarrollo%20de%20Aplicaciones%20Web%20(DAW)&descAlignY=58&descSize=16" />
   
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Desarrolladora+Java+%26+Spring+Boot;Automatizaci%C3%B3n+e+IA+con+Python;Desarrollo+Web+Full+Stack" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Desarrolladora;Automatizaci%C3%B3n+e+IA+con+Python;Desarrollo+Web+Full+Stack" alt="Typing SVG" />
 </div>
 
 ---

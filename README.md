@@ -1,65 +1,102 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=160&section=header&text=Laura%20Mongua&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Desarrolladora%20Web%20Full%20Stack%20%7C%20Automatizaci%C3%B3n%20e%20IA&descAlignY=60&descSize=16" />
-</div>
+  <!-- CABECERA PRINCIPAL HUD -->
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f19,100:1e1633&height=120&section=header&text=LAURA%20MONGUA%20//%20CV-SYSTEM:%20ACTIVE&fontSize=26&fontColor=fff&animation=twinkling&fontAlignY=40&desc=Desarrolladora%20Web%20Full%20Stack%20(2º%20DAW)%20•%20Visión%20Artificial,%20Automatización%20e%20IA&descAlignY=65&descSize=12&descColor=06B6D4" width="100%" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=A855F7&center=true&vCenter=true&width=550&lines=Estudiante+de+2%C2%BA+DAW+(Desarrollo+de+Aplicaciones+Web);Especializada+en+Visi%C3%B3n+Artificial+y+Bots+con+Python;Desarrollo+Backend+con+Java%2C+Spring+y+Node.js" alt="Typing SVG" />
-</p>
+  <br/>
 
----
-
-### 🚀 Perfil & Enfoque
-- 🎓 **Formación:** Cursando **2º de DAW**, enfocada en arquitectura web escalable y desarrollo Full Stack.
-- 🤖 **Especialidad:** Creación de soluciones con **Visión Artificial, automatización de procesos e IA** aplicada.
-- 🎯 **Objetivo:** Aportar valor técnico en proyectos reales combinando lógica backend sólida con interfaces modernas.
-
----
-
-### 📊 GitHub Metrics & Actividad
-<div align="center">
-  <img src="https://github.com/lauramongua/lauramongua/blob/main/github-metrics.svg" alt="GitHub Metrics Dashboard" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lauramongua&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=%5B%5D_STREAMING_DATA_FROM_DAW_CORE_...;%5B%5D_CV_ENGINE_ACTIVE%3A_OpenCV_•_MediaPipe_•_YOLO;%5B%5D_BACKEND%3A_Python_•_Java_Spring_•_Node.js;%5B%5D_AUTOMATIZANDO_EL_FUTURO_CON_IA" alt="Typing SVG" />
 </div>
 
 ---
 
-### 🌟 Proyecto Destacado
-<table>
+<table width="100%">
   <tr>
-    <td width="65%">
-      <h3>🧠 análisis_lenguaje_corporal</h3>
-      <p>Sistema desarrollado en <strong>Python</strong> enfocado en la <strong>visión artificial y el reconocimiento de posturas</strong>. Analiza e interpreta gestos y movimientos corporales en tiempo real mediante procesamiento de imagen, detectando patrones de comunicación no verbal de forma automatizada.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Computer_Vision-A855F7?style=flat-square" />
-        <img src="https://img.shields.io/badge/Image_Processing-10B981?style=flat-square" />
-      </p>
-      <a href="https://github.com/lauramongua/analisis_lenguaje_corporal"><strong>🔗 Ver código en GitHub →</strong></a>
+    <!-- Columna Izquierda: Visor de Visión Artificial Animado -->
+    <td width="48%" valign="top">
+      <div align="center">
+        <img src="./cv-analysis.svg" alt="Computer Vision Live Analysis" width="100%" />
+      </div>
     </td>
-    <td width="35%" align="center">
-      <img src="https://skillicons.dev/icons?i=python,opencv&perline=2" width="110" />
+    <!-- Columna Derecha: Datos de la desarrolladora en formato Terminal -->
+    <td width="52%" valign="top">
+      <table width="100%" style="background: #0b0f19; border: 1px solid #1e293b; border-radius: 10px; padding: 12px; font-family: monospace;">
+        <tr>
+          <td>
+            <span style="color: #a855f7; font-weight: bold;">laura@dev:~$</span> <span style="color: #e2e8f0;">sys_info</span><br/>
+            <span style="color: #38bdf8;">───────────────────────────────────</span><br/>
+            <span style="color: #06b6d4;">[SO]</span> 2º DAW (Desarrollo Aplicaciones Web)<br/>
+            <span style="color: #06b6d4;">[ESPECIALIDAD]</span> Visión Artificial &amp; Backend<br/>
+            <span style="color: #06b6d4;">[UBICACIÓN]</span> España 🇪🇸<br/>
+            <span style="color: #06b6d4;">[LENGUAJES]</span> Python • Java • JavaScript • PHP • SQL<br/>
+            <span style="color: #06b6d4;">[FRAMEWORKS]</span> Spring Boot • Node.js • OpenCV<br/>
+            <span style="color: #06b6d4;">[ENTORNO]</span> Linux (Ubuntu) • Git • Docker • VSCode<br/>
+            <span style="color: #06b6d4;">[STATUS]</span> Buscando retos Full Stack / Backend<br/>
+            <span style="color: #38bdf8;">───────────────────────────────────</span><br/>
+            <span style="color: #22c55e;">[● CONNECTED]</span> 60 FPS • CV_PIPELINE: RUNNING
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
 </table>
 
 ---
 
-### 📂 Repositorios y Desarrollos
-| Proyecto | Descripción | Stack Principal | Enlace |
-| :--- | :--- | :---: | :---: |
-| **Control gestual** | Interacción y control del sistema por gestos mediante cámara y visión artificial. | `Python` | [Repo](https://github.com/lauramongua) |
-| **bot_tareas** | Bot automatizado para gestionar, organizar y recordar tareas pendientes. | `Python` | [Repo](https://github.com/lauramongua) |
-| **ia_estudio** | Herramienta web diseñada para optimizar el aprendizaje mediante Inteligencia Artificial. | `HTML / Web` | [Repo](https://github.com/lauramongua) |
-| **Desafío** | Aplicación interactiva orientada a la lógica y resolución de retos en el navegador. | `JavaScript` | [Repo](https://github.com/lauramongua) |
+### 🚀 Módulos y Proyectos // REPOS_TELEMETRY
+
+<table width="100%">
+  <!-- Proyecto 1: Análisis lenguaje corporal -->
+  <tr>
+    <td style="border: 1px solid #1e293b; border-radius: 8px; padding: 16px; background: #0d1324;">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h4 style="margin: 0; color: #06b6d4;">🧠 análisis_lenguaje_corporal</h4>
+        <span style="background: #3b0764; color: #c084fc; padding: 2px 8px; border-radius: 12px; font-size: 11px; font-family: monospace;">CV_POSTURE_DETECTION</span>
+      </div>
+      <p style="font-size: 13.5px; color: #94a3b8; margin: 8px 0;">Reconocimiento de posturas y gestos en tiempo real mediante procesamiento de imagen con Python y OpenCV. Automatiza la detección de patrones no verbales.</p>
+      <div style="margin-top: 10px;">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+        <img src="https://img.shields.io/badge/Confidence-99.4%25-22c55e?style=flat-square" />
+        <a href="https://github.com/lauramongua/analisis_lenguaje_corporal" style="float: right; color: #a855f7; text-decoration: none; font-weight: bold; font-size: 13px;">Ver código fuente →</a>
+      </div>
+    </td>
+  </tr>
+  <!-- Proyecto 2: Control gestual -->
+  <tr>
+    <td style="border: 1px solid #1e293b; border-radius: 8px; padding: 16px; background: #0d1324; margin-top: 12px;">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h4 style="margin: 0; color: #06b6d4;">🖐️ Control gestual</h4>
+        <span style="background: #032b30; color: #2dd4bf; padding: 2px 8px; border-radius: 12px; font-size: 11px; font-family: monospace;">GESTURE_CONTROL</span>
+      </div>
+      <p style="font-size: 13.5px; color: #94a3b8; margin: 8px 0;">Sistema de interacción humano-máquina por visión artificial que traduce gestos manuales en comandos del sistema operativo.</p>
+      <div>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/MediaPipe-007ACC?style=flat-square" />
+        <a href="https://github.com/lauramongua" style="float: right; color: #a855f7; text-decoration: none; font-weight: bold; font-size: 13px;">Ver código fuente →</a>
+      </div>
+    </td>
+  </tr>
+  <!-- Proyecto 3: bot_tareas -->
+  <tr>
+    <td style="border: 1px solid #1e293b; border-radius: 8px; padding: 16px; background: #0d1324; margin-top: 12px;">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h4 style="margin: 0; color: #06b6d4;">🤖 bot_tareas</h4>
+        <span style="background: #1e1b4b; color: #818cf8; padding: 2px 8px; border-radius: 12px; font-size: 11px; font-family: monospace;">AUTOMATION</span>
+      </div>
+      <p style="font-size: 13.5px; color: #94a3b8; margin: 8px 0;">Bot autónomo en Python para organizar, priorizar y recordar tareas del día a día de forma automatizada.</p>
+      <div>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Automation-10B981?style=flat-square" />
+        <a href="https://github.com/lauramongua" style="float: right; color: #a855f7; text-decoration: none; font-weight: bold; font-size: 13px;">Ver código fuente →</a>
+      </div>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🛠️ Stack Tecnológico & Herramientas
+### 🛠️ Stack Tecnológico // CORE_ASSETS
+
 <div align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=java,spring,python,js,nodejs,php,html,css,git,github,vscode,idea,mysql,linux&perline=7" />
@@ -68,6 +105,8 @@
 
 ---
 
+### 📊 Actividad en GitHub // STREAM_METRICS
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=90&section=footer" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lauramongua&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>

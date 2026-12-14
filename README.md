@@ -1,9 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f19,100:1e1633&height=120&section=header&text=LAURA%20MONGUA%20//%20CV-SYSTEM:%20ACTIVE&fontSize=26&fontColor=fff&animation=twinkling&fontAlignY=40&desc=Desarrolladora%20Web%20Full%20Stack%20(2º%20DAW)%20%7C%20Visión%20Artificial,%20Automatización%20e%20IA&descAlignY=65&descSize=12&descColor=06B6D4" width="100%" />
-
-  <br/>
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=STREAMING_DATA_FROM_DAW_CORE...;CV_ENGINE_ACTIVE%3A+OpenCV+%7C+MediaPipe+%7C+YOLO;BACKEND%3A+Python+%7C+Java+Spring+%7C+Node.js;AUTOMATIZANDO_EL_FUTURO_CON_IA" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f19,100:1e1633&height=100&section=header&text=LAURA%20MONGUA%20//%20CV-SYSTEM:%20ACTIVE&fontSize=20&fontColor=cbd5e1&fontAlignY=42&desc=Desarrolladora%20Web&descAlignY=68&descSize=10&descColor=94a3b8" width="100%" />
 </div>
 
 ---
@@ -11,10 +7,48 @@
 <table width="100%">
   <tr>
     <td width="49%" valign="top">
-      <img src="./cv-analysis.svg" alt="Computer Vision Live Analysis" width="100%" />
+      <img src="https://raw.githubusercontent.com/lauramongua/lauramongua/main/cv-analysis.svg" alt="Computer Vision Live Analysis" width="100%" />
     </td>
     <td width="51%" valign="top">
-      <img src="./sys-info.svg" alt="System Telemetry" width="100%" />
+      <img src="https://raw.githubusercontent.com/lauramongua/lauramongua/main/sys-info.svg" alt="System Telemetry" width="100%" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🚧 Desarrollos en Progreso // IN_DEVELOPMENT
+
+<table width="100%">
+  <tr>
+    <td width="100%">
+      <h4>🏢 JLN HIRE <code>[BACKEND_API_REST]</code> <code>[IN_DEVELOPMENT]</code></h4>
+      <p>API REST monolítica por capas (<code>controller → service → repository → PostgreSQL</code>) para automatizar la coordinación de entrevistas técnicas sin intercambio de correos. Gestiona ofertas, candidaturas, enlaces únicos con caducidad para disponibilidad horaria, validación de solapamientos y estados de entrevista.</p>
+      <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/Spring_Security_%2B_JWT-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" />
+      <img src="https://img.shields.io/badge/Flyway_%2B_Swagger-06B6D4?style=flat-square" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <h4>💪 LMPULSE <code>[PWA_MOBILE_APP]</code> <code>[IN_DEVELOPMENT]</code></h4>
+      <p>Aplicación web progresiva (PWA) <em>offline-first</em> diseñada para registrar entrenamientos de fuerza con una mano en tiempo real (peso, repeticiones, RIR, copia rápida de series anteriores y temporizador de descanso), con rutinas personalizadas, gráficas de progresión, récords personales, calendario de historial y exportación/importación de copias de seguridad.</p>
+      <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/Offline_First-10B981?style=flat-square" />
+      <img src="https://img.shields.io/badge/Data_Charts-A855F7?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <h4>📅 Software como servicio (SaaS) para la gestión de personal y turnos. <code>[FULLSTACK_SAAS]</code> <code>[ARCHITECTING]</code></h4>
+      <p>Plataforma SaaS web y móvil para digitalizar la gestión integral de personal en pymes: ciclo completo desde alta de empleados y disponibilidad hasta planificación y publicación de turnos, gestión de cambios/ausencias, coberturas y control horario.</p>
+      <img src="https://img.shields.io/badge/SaaS_Architecture-06B6D4?style=flat-square" />
+      <img src="https://img.shields.io/badge/Full_Stack-A855F7?style=flat-square" />
+      <img src="https://img.shields.io/badge/Responsive_Web-38BDF8?style=flat-square" />
     </td>
   </tr>
 </table>
@@ -75,7 +109,7 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,python,js,nodejs,php,html,css,git,github,vscode,idea,mysql,linux&perline=7" />
+    <img src="https://skillicons.dev/icons?i=java,spring,python,js,react,nodejs,php,html,css,postgres,mysql,docker,git,github,linux,vscode,idea,postman&perline=9" />
   </a>
 </div>
 

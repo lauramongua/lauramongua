@@ -1,0 +1,36 @@
+<svg width="420" height="280" viewBox="0 0 420 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="280" rx="10" fill="#0b0f19" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="1" y="1" width="418" height="32" rx="9" fill="#0d1424"/>
+  <line x1="0" y1="33" x2="420" y2="33" stroke="#1e293b"/>
+
+  <!-- Botones macOS -->
+  <circle cx="16" cy="16" r="4" fill="#ef4444"/>
+  <circle cx="28" cy="16" r="4" fill="#eab308"/>
+  <circle cx="40" cy="16" r="4" fill="#22c55e"/>
+  <text x="60" y="21" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11" font-weight="bold">SYSTEM_ARCHITECTURE &amp; TELEMETRY [BASH]</text>
+
+  <!-- Comando -->
+  <text x="20" y="56" font-family="ui-monospace, monospace" font-size="12.5">
+    <tspan fill="#a855f7" font-weight="bold">laura@dev:~$</tspan> <tspan fill="#f8fafc">sys_info --all</tspan>
+  </text>
+  <line x1="20" y1="66" x2="400" y2="66" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Datos con colores reales -->
+  <g font-family="ui-monospace, monospace" font-size="11.5">
+    <text x="20" y="88"><tspan fill="#06b6d4" font-weight="bold">[SO]          </tspan><tspan fill="#e2e8f0">2º DAW · Desarrollo Aplicaciones Web</tspan></text>
+    <text x="20" y="109"><tspan fill="#06b6d4" font-weight="bold">[ESPECIALIDAD]</tspan><tspan fill="#e2e8f0">Visión Artificial &amp; Full Stack</tspan></text>
+    <text x="20" y="130"><tspan fill="#06b6d4" font-weight="bold">[UBICACIÓN]   </tspan><tspan fill="#e2e8f0">España</tspan></text>
+    <text x="20" y="151"><tspan fill="#06b6d4" font-weight="bold">[LENGUAJES]   </tspan><tspan fill="#e2e8f0">Python · Java · JS · PHP · SQL</tspan></text>
+    <text x="20" y="172"><tspan fill="#06b6d4" font-weight="bold">[BACKEND]     </tspan><tspan fill="#e2e8f0">Spring Boot · Node.js · MySQL</tspan></text>
+    <text x="20" y="193"><tspan fill="#06b6d4" font-weight="bold">[IA &amp; CV]     </tspan><tspan fill="#e2e8f0">OpenCV · MediaPipe · Bots Python</tspan></text>
+    <text x="20" y="214"><tspan fill="#06b6d4" font-weight="bold">[ENTORNO]     </tspan><tspan fill="#e2e8f0">Linux (Ubuntu/Debian) · Git · Docker</tspan></text>
+  </g>
+
+  <line x1="20" y1="232" x2="400" y2="232" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Estado final -->
+  <circle cx="25" cy="253" r="4" fill="#22c55e"/>
+  <text x="36" y="257" font-family="ui-monospace, monospace" font-size="11">
+    <tspan fill="#22c55e" font-weight="bold">[CONNECTED]</tspan> <tspan fill="#94a3b8">60 FPS • CV_PIPELINE: RUNNING</tspan>
+  </text>
+</svg>

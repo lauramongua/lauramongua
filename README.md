@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/lauramongua/lauramongua/main/header.svg" alt="Laura Mongua - Desarrolladora Web" width="100%" />
+  <img src="https://raw.githubusercontent.com/lauramongua/lauramongua/main/header.svg?v=2" alt="Laura Mongua - Desarrolladora Web" width="100%" />
 </div>
-
 ---
 
 <table width="100%">

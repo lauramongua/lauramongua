@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f19,100:1e1633&height=100&section=header&text=LAURA%20MONGUA%20//%20CV-SYSTEM:%20ACTIVE&fontSize=20&fontColor=cbd5e1&fontAlignY=42&desc=Desarrolladora%20Web&descAlignY=68&descSize=10&descColor=94a3b8" width="100%" />
+  <img src="https://raw.githubusercontent.com/lauramongua/lauramongua/main/header.svg" alt="Laura Mongua - Desarrolladora Web" width="100%" />
 </div>
 
 ---
